@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b19"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" opacity="0.5"/>
+
+  <!-- Dynamic Animated Background Elements (kept behind text) -->
+  <g opacity="0.35">
+    <!-- Animated telemetry waves -->
+    <path d="M0,240 Q300,180 600,240 T1200,240" fill="none" stroke="#38bdf8" stroke-width="2">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite"
+        values="M0,240 Q300,180 600,240 T1200,240;
+                M0,240 Q300,290 600,240 T1200,240;
+                M0,240 Q300,180 600,240 T1200,240"/>
+    </path>
+    <path d="M0,260 Q300,300 600,260 T1200,260" fill="none" stroke="#818cf8" stroke-width="1.5">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M0,260 Q300,300 600,260 T1200,260;
+                M0,260 Q300,210 600,260 T1200,260;
+                M0,260 Q300,300 600,260 T1200,260"/>
+    </path>
+
+    <!-- Radar / SOC Pulse on right -->
+    <circle cx="1020" cy="160" r="45" fill="none" stroke="#38bdf8" stroke-width="1.5">
+      <animate attributeName="r" values="20;110" dur="3.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1020" cy="160" r="45" fill="none" stroke="#c084fc" stroke-width="1.5">
+      <animate attributeName="r" values="20;110" dur="3.5s" begin="1.75s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0" dur="3.5s" begin="1.75s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Floating data nodes -->
+    <circle cx="140" cy="70" r="4" fill="#38bdf8">
+      <animate attributeName="cy" values="70;90;70" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="280" cy="250" r="3" fill="#c084fc">
+      <animate attributeName="cy" values="250;225;250" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="880" cy="65" r="4" fill="#818cf8">
+      <animate attributeName="cy" values="65;85;65" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Backdrop for Readability -->
+  <rect x="60" y="65" width="920" height="190" rx="12" fill="#070b19" fill-opacity="0.72" stroke="#334155" stroke-width="1"/>
+
+  <!-- Foreground Title & Subtitle -->
+  <text x="95" y="135" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#ffffff" letter-spacing="0.5">
+    Awesome Security Operations
+  </text>
+  <text x="95" y="182" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="url(#accentGrad)">
+    SecOps • SIEM • XDR • Detection-as-Code • SOAR
+  </text>
+  <text x="95" y="222" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" fill="#94a3b8">
+    Curated Ecosystem of Enterprise Platforms &amp; Open-Source Security Data Lakes
+  </text>
+</svg>
