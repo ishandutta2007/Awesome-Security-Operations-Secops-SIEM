@@ -1,6 +1,14 @@
-# Awesome-Security-Operations-Secops-SIEM
+![Awesome Security Operations (SecOps / SIEM)](assets/banner.svg)
 
-## Top Security Operations (SecOps / SIEM) Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img align="right" alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🛡️ Awesome-Security-Operations-Secops-SIEM
+
+## 🚀 Top Security Operations (SecOps / SIEM) Ecosystem
 
 
 
@@ -28,79 +36,32 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global Security Operations (SecOps) and SIEM market is estimated at **$6B–$10B+ annually** (with broader SecOps/XDR/SOAR suites exceeding **$20B+**) and is growing rapidly due to cloud migration, AI-driven threat detection, and compliance mandates. The sector is **moderately fragmented**, featuring a mix of dominant hyperscale/enterprise platforms (Microsoft, Google, Cisco/Splunk, Palo Alto Networks, CrowdStrike) alongside specialized, fast-growing cloud-native and open-source challengers.
 
-- [Disclaimer](#disclaimer)
+## ☁️ SaaS/Hosted Platforms
 
-
-
-## SaaS/Hosted Platforms
-
-
-
-- **[Oracle Cloud Infrastructure (OCI) Security Operations & Cloud Guard](https://oracle.com)**  
-
-  Cloud-native security posture, threat detection, and SOC monitoring suite uniting centralized log analytics, automated remediation responders, and compliance auditing.
-
-
-
-- **[Splunk Enterprise Security (Cisco)](https://splunk.com)**  
-
-  Industry-standard enterprise SIEM and SOC platform delivering risk-based alerting, threat intelligence correlation, SPL threat hunting, and SOAR integration.
-
-
-
-- **[Microsoft Sentinel](https://microsoft.com)**  
-
-  Cloud-native SIEM and SOAR solution built on Azure offering AI-assisted threat analytics, Microsoft Defender XDR integration, and hundreds of data connectors.
-
-
-
-- **[CrowdStrike Falcon LogScale & Next-Gen SIEM](https://crowdstrike.com)**  
-
-  High-speed, index-free log management and Next-Gen SIEM uniting Falcon EDR telemetry with third-party security logs for sub-second threat hunting.
-
-
-
-- **[Palo Alto Networks Cortex XSIAM](https://paloaltonetworks.com)**  
-
-  AI-driven autonomous Security Operations platform converging SIEM, SOAR, ASM, and XDR into a unified data lake and automated incident response engine.
-
-
-
-- **[Google SecOps (formerly Chronicle SIEM & SOAR)](https://google.com)**  
-
-  Petabyte-scale cloud-native SecOps suite combining YARA-L detection rules, Mandiant threat intelligence, VirusTotal enrichment, and automated SOAR playbooks.
-
-
-
-- **[Exabeam](https://exabeam.com)**  
-
-  AI-driven SecOps and User and Entity Behavior Analytics (UEBA) platform automating timeline reconstruction, insider threat detection, and TDIR workflows.
-
-
-
-- **[Datadog Cloud SIEM](https://datadoghq.com)**  
-
-  Real-time cloud security monitoring solution analyzing operational and security logs on the fly with out-of-the-box MITRE ATT&CK detection rules.
-
-
-
-- **[Sumo Logic Cloud SIEM](https://sumologic.com)**  
-
-  Cloud-native SIEM offering automated alert triage, entity correlation, compliance reporting, and multi-cloud log analytics.
-
-
-
-- **[Panther](https://panther.com)**  
-
-  Cloud-scale, Detection-as-Code SIEM built for security engineering teams using Python rules, Snowflake/data-lake storage, and CI/CD Git workflows.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Sentinel](https://microsoft.com)** | Cloud-native SIEM and SOAR solution built on Azure offering AI-assisted threat analytics, Microsoft Defender XDR integration, and hundreds of data connectors. | Pay-As-You-Go starting at ~$4.30/GB ingested (varies by region; commitment tiers available). | **31-day free trial**: First 10 GB/day of Analytics logs free (up to 20 workspaces per Azure tenant). | ~$245B+ annual revenue (~$3T+ market cap) |
+| **[Google SecOps (formerly Chronicle SIEM & SOAR)](https://google.com)** | Petabyte-scale cloud-native SecOps suite combining YARA-L detection rules, Mandiant threat intelligence, VirusTotal enrichment, and automated SOAR playbooks. | Enterprise-quoted prepaid data credit tiers (Standard, Enterprise, Enterprise Plus); typically $100K+/yr. | **No self-service SIEM free tier**; partner-led PoC trials & free Chronicle SOAR Community Edition. | ~$350B+ annual revenue (~$2T+ market cap) |
+| **[Oracle Cloud Infrastructure (OCI) Security Operations & Cloud Guard](https://oracle.com)** | Cloud-native security posture, threat detection, and SOC monitoring suite uniting centralized log analytics, automated remediation responders, and compliance auditing. | Core Cloud Guard is **$0/mo (100% Free)**; Instance Security Standard is $0/node/hr (Enterprise paid per node/hr). | **Free forever**: Unlimited core Cloud Guard & 950,000 free ad-hoc Instance Security queries/month. | ~$53B+ annual revenue (~$400B+ market cap) |
+| **[Splunk Enterprise Security (Cisco)](https://splunk.com)** | Industry-standard enterprise SIEM and SOC platform delivering risk-based alerting, threat intelligence correlation, SPL threat hunting, and SOAR integration. | Core Splunk Enterprise starts at **~$2,277/yr** (1 GB/day) + ES add-on (typically ~2x base license). | **60-day trial** (Splunk Enterprise, 500 MB/day) or **15-day trial** (Splunk Cloud, 5 GB/day); ES requires sales-issued 30/90-day license. | ~$54B+ annual revenue (~$230B+ Cisco market cap; Splunk acquired for $28B) |
+| **[Palo Alto Networks Cortex XSIAM](https://paloaltonetworks.com)** | AI-driven autonomous Security Operations platform converging SIEM, SOAR, ASM, and XDR into a unified data lake and automated incident response engine. | Custom enterprise quote starting at **100 GB/day** analytics tier minimum (typically $100K+/yr). | **No self-service free trial**; requires sales-coordinated Proof of Concept (PoC) or guided Demo 'n' Dash. | ~$8B+ annual revenue (~$110B+ market cap) |
+| **[CrowdStrike Falcon LogScale & Next-Gen SIEM](https://crowdstrike.com)** | High-speed, index-free log management and Next-Gen SIEM uniting Falcon EDR telemetry with third-party security logs for sub-second threat hunting. | Native Falcon EDR/XDR telemetry is **$0**; 3rd-party log ingestion starts via custom GB/day & retention commits. | **15-day free trial** (no credit card); **10 GB/day free tier** (7-day retention) for existing Falcon/XDR customers. | ~$3.9B+ annual revenue (~$80B+ market cap) |
+| **[Datadog Cloud SIEM](https://datadoghq.com)** | Real-time cloud security monitoring solution analyzing operational and security logs on the fly with out-of-the-box MITRE ATT&CK detection rules. | **$5.00 per 1M analyzed events/mo** (annual) + $0.10/GB log ingestion + $15/host/mo (Infra Pro). | **14-day free trial** for Cloud SIEM; **Free forever tier** supports up to 5 hosts (1-day metric retention). | ~$2.6B+ annual revenue (~$45B+ market cap) |
+| **[Exabeam](https://exabeam.com)** | AI-driven SecOps and User and Entity Behavior Analytics (UEBA) platform automating timeline reconstruction, insider threat detection, and TDIR workflows. | Enterprise packages (New-Scale Fusion/SIEM) start at **~$75,000/yr** based on GB/day ingestion. | **No self-service free trial**; offers **30-to-60 day Proof of Value (POV)** via sales/partners. | ~$2.4B valuation (private; merged with LogRhythm) |
+| **[Sumo Logic Cloud SIEM](https://sumologic.com)** | Cloud-native SIEM offering automated alert triage, entity correlation, compliance reporting, and multi-cloud log analytics. | Consumption/Cloud Flex Credit model; lower-tier packages available up to ~$25,000/yr via credit card. | **30-day full-access free trial** (ingest own data) or **14-day sandbox trial** (preloaded sample data). | ~$1.7B acquisition valuation (private; Francisco Partners) |
+| **[Panther](https://panther.com)** | Cloud-scale, Detection-as-Code SIEM built for security engineering teams using Python rules, Snowflake/data-lake storage, and CI/CD Git workflows. | Starts at **$50,000/yr** (AWS Marketplace baseline for 1 TB/mo ingestion & 1-year retention). | **No self-service free trial**; requires sales-led Proof of Concept (PoC) or custom demo. | ~$1.4B valuation (private; Series B) |
 
 
 
